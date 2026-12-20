@@ -1,7 +1,7 @@
 """Writes one line to /output/entry.txt."""
 from pathlib import Path
 
-LINE = 'I forgot your birthday because the calendar did not remind me.'
+LINE = "I didn't forget your birthday — I was so committed to the surprise that I surprised myself by missing it entirely."
 
 def main():
     out = Path("/output")
